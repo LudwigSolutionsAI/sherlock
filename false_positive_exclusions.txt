@@ -3,6 +3,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Audiojungle
 Chatujme.cz
 Codolio
 DeviantArt
@@ -14,6 +15,7 @@ Hashnode
 Hubski
 Instapaper
 Linktree
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -27,7 +29,6 @@ Shelf
 SlideShare
 Splice
 Spotify
-TikTok
 TryHackMe
 Velomania
 Vero
