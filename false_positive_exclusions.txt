@@ -3,8 +3,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
-Carbonmade
 Championat
 Chatujme.cz
 Codolio
@@ -16,8 +14,10 @@ Hashnode
 Hubski
 Instapaper
 Linktree
+LushStories
 Memrise
 ObservableHQ
+Odysee
 PCGamer
 Rarible
 Realmeye
@@ -44,3 +44,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+threads
