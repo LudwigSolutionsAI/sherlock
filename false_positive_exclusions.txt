@@ -4,8 +4,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
-Blogger
 Championat
 Chatujme.cz
 Codolio
@@ -35,8 +33,8 @@ Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
 YandexMusic
+authorSTREAM
 dailykos
 fixya
 hunting
