@@ -1,3 +1,4 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
@@ -10,15 +11,20 @@ Codolio
 DeviantArt
 Discord.bio
 GaiaOnline
+GeeksforGeeks
+HackerRank
 Hashnode
 Hubski
 Instapaper
+Itch.io
 Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
+Pornhub
 Rarible
 Realmeye
 Reddit
@@ -30,7 +36,6 @@ SlideShare
 Spotify
 Trakt
 TryHackMe
-Velog
 Velomania
 Vero
 Wikipedia
