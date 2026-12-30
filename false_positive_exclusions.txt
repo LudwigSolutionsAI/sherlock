@@ -4,23 +4,25 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
+BabyRu
+Carbonmade
 Championat
 Chatujme.cz
 Codecademy
 Codolio
+DMOJ
 DeviantArt
 Discord.bio
-Eintracht Frankfurt Forum
-F3.cool
 GaiaOnline
 GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
+Itch.io
 Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -47,4 +49,6 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
+xHamster
