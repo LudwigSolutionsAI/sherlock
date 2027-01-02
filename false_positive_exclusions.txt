@@ -3,10 +3,9 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
+Blogger
 Championat
 Chatujme.cz
-Codecademy
 Codolio
 DMOJ
 DeviantArt
@@ -16,7 +15,6 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
-Itch.io
 Kongregate
 Linktree
 Memrise
@@ -32,6 +30,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
